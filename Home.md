@@ -21,6 +21,8 @@ GappleDiet/
            pack.mcmeta
 ```
 
+![Datapack structure](https://raw.githubusercontent.com/colduw/dietplus/main/.github/docs/datapack-structure.png)
+
 <br>
 
 The `GappleDiet/pack.mcmeta` is mandatory, put the following in it
@@ -61,6 +63,8 @@ The `GappleDiet/pack.mcmeta` is mandatory, put the following in it
 ```
 if `display_name` is empty, it will fallback to localization first, then the default group name
 
+![New group example](https://raw.githubusercontent.com/colduw/dietplus/main/.github/docs/diet-new-group.png)
+
 <br>
 
 `data/gapplediet/dietplus/suites/builtin.json` defines how the group effects the player, for example:
@@ -96,6 +100,8 @@ if `display_name` is empty, it will fallback to localization first, then the def
 Will give +20 hearts to the player if the `gapple` group is above 20% (0.2), and below 100% (1.0). To match any group, use `every` instead of `all`
 
 Other operations include: `multiply_base`, and `multiply_total`.
+
+![New group effects example](https://raw.githubusercontent.com/colduw/dietplus/main/.github/docs/diet-custom-effect.png)
 
 
 ## 2. Applying the pack
@@ -133,6 +139,8 @@ The json in the `lang` folder can be named from any of the supported languages. 
 ```
 
 Enable it in the Resource Packs tab, for more information about Loading resource packs: https://minecraft.wiki/w/Tutorial:Loading_a_resource_pack
+
+![Localization example](https://raw.githubusercontent.com/colduw/dietplus/main/.github/docs/diet-new-group-name.png)
 
 <br>
 
