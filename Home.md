@@ -112,6 +112,30 @@ For more general information, read the minecraft wiki's entry on Datapacks: http
 
 <br>
 
+## 3. Localizing the group name
+Localization can be achieved by using resource packs. 
+inside `minecraft/resourcepacks`:
+```go
+DietLocalization/
+                 assets/
+                 |      dietplus/
+                 |               lang/
+                 |                    en_us.json
+                 pack.mcmeta
+```
+
+The json in the `lang` folder can be named from any of the supported languages. (https://minecraft.wiki/w/Language), and it should contain your group name. For example:
+
+```json
+{
+    "groups.dietplus.gapple.name": "New Name!"
+}
+```
+
+Enable it in the Resource Packs tab, for more information about Loading resource packs: https://minecraft.wiki/w/Tutorial:Loading_a_resource_pack
+
+<br>
+
 > [!CAUTION]
 > This tutorial was made for/in 1.20.2. In later versions, some features were changed in how datapacks need to be formatted.
 > <hr>
